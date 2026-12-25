@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-clocks\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-clocks/issues/\n"
-"POT-Creation-Date: 2026-03-11 19:57+0000\n"
-"PO-Revision-Date: 2026-04-13 23:29+0200\n"
+"POT-Creation-Date: 2026-09-14 15:43+0000\n"
+"PO-Revision-Date: 2026-12-25 20:25+0100\n"
 "Last-Translator: Peter Mráz <etkinator@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -112,7 +112,7 @@ msgstr "Aktuálny panel s hodinami."
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:7
 msgid "Keep track of time"
-msgstr "Uchováva časovú stopu"
+msgstr "Sledujte čas"
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:9
 msgid ""
@@ -132,7 +132,7 @@ msgstr "Umožňuje nastaviť rôzne časy zobudenia"
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:16
 msgid "Measure elapsed time with an accurate stopwatch"
-msgstr "Odmeria uplynutý čas s presnými stopkami"
+msgstr "Odmeria uplynutý čas pomocou presných stopiek"
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:17
 msgid "Set timers to properly cook your food"
@@ -155,7 +155,8 @@ msgid "Timer screen"
 msgstr "Obrazovka s časovačmi"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.clocks.metainfo.xml.in.in:220 src/window.vala:254
+#: data/org.gnome.clocks.metainfo.xml.in.in:228
+#: data/org.gnome.clocks.metainfo.xml.in.in:230 src/window.vala:254
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
 
@@ -170,7 +171,7 @@ msgstr "Pridať _budík…"
 
 #: data/ui/alarm-ringing-panel.ui:26
 msgid "_Stop"
-msgstr "_Pozastaviť"
+msgstr "_Zastaviť"
 
 #: data/ui/alarm-ringing-panel.ui:42
 msgid "S_nooze"
@@ -192,7 +193,7 @@ msgstr "Odstrániť"
 
 #. Translators: Tooltip for the + button
 #: data/ui/alarm-setup-dialog.ui:6 src/alarm-face.vala:28
-#: src/alarm-setup-dialog.vala:128
+#: src/alarm-setup-dialog.vala:126
 msgid "New Alarm"
 msgstr "Nový budík"
 
@@ -526,7 +527,7 @@ msgstr "Pridať svetový č_as…"
 
 #: data/ui/world-location-dialog.ui:4
 msgid "Add World Clock"
-msgstr "Prid_ať svetový čas"
+msgstr "Pridať svetový čas"
 
 #: data/ui/world-location-dialog.ui:43
 msgid "Search cities"
@@ -559,7 +560,7 @@ msgstr "Západ slnka"
 #: src/alarm-face.vala:157
 #, c-format
 msgid "Alarm set for %s from now"
-msgstr "Budík je nastavený na %s od teraz"
+msgstr "Budík je nastavený o %s"
 
 #. Prior to 3.36 unnamed alarms would just be called "Alarm",
 #. pretend alarms called "Alarm" don't have a name (of course
@@ -598,35 +599,35 @@ msgstr "Zmeškali ste budík %s"
 msgid "Alarm was missed"
 msgstr "Zmeškali ste budík"
 
-#: src/alarm-setup-dialog.vala:41
+#: src/alarm-setup-dialog.vala:39
 msgid "1 minute"
 msgstr "1 minúta"
 
-#: src/alarm-setup-dialog.vala:42
+#: src/alarm-setup-dialog.vala:40
 msgid "5 minutes"
 msgstr "5 minút"
 
-#: src/alarm-setup-dialog.vala:43
+#: src/alarm-setup-dialog.vala:41
 msgid "10 minutes"
 msgstr "10 minút"
 
-#: src/alarm-setup-dialog.vala:44
+#: src/alarm-setup-dialog.vala:42
 msgid "15 minutes"
 msgstr "15 minút"
 
-#: src/alarm-setup-dialog.vala:45
+#: src/alarm-setup-dialog.vala:43
 msgid "20 minutes"
 msgstr "20 minút"
 
-#: src/alarm-setup-dialog.vala:46
+#: src/alarm-setup-dialog.vala:44
 msgid "30 minutes"
 msgstr "30 minút"
 
-#: src/alarm-setup-dialog.vala:128
+#: src/alarm-setup-dialog.vala:126
 msgid "Edit Alarm"
 msgstr "Upraviť budík"
 
-#: src/alarm-setup-dialog.vala:131
+#: src/alarm-setup-dialog.vala:129
 msgid "_Done"
 msgstr "_Dokončiť"
 
