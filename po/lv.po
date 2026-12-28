@@ -4,40 +4,42 @@
 #
 # SPDX-FileCopyrightText: 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024 Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
 # Vika Leimane <vika.leimane@gmail.com>, 2020.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-clocks master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-clocks/issues/\n"
-"POT-Creation-Date: 2024-08-31 14:18+0000\n"
-"PO-Revision-Date: 2024-09-11 22:25+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-09-14 15:43+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.clocks.desktop.in.in:3 data/org.gnome.clocks.desktop.in.in:4
+#: data/org.gnome.clocks.desktop.in.in:2 data/org.gnome.clocks.desktop.in.in:3
 #: data/org.gnome.clocks.metainfo.xml.in.in:6 data/ui/window.ui:27
-#: src/main.vala:25 src/window.vala:244 src/window.vala:299
+#: src/main.vala:26 src/window.vala:252 src/window.vala:304
 #: src/world-standalone.vala:24
 msgid "Clocks"
 msgstr "Pulksteņi"
 
-#: data/org.gnome.clocks.desktop.in.in:5
+#: data/org.gnome.clocks.desktop.in.in:4
 msgid "Clocks for world times, plus alarms, stopwatch and a timer"
 msgstr "Pulksteņi pasaules laikiem, kā arī modinātājs, hronometrs un taimeris"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.clocks.desktop.in.in:7
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.clocks.desktop.in.in:6
 msgid "time;timer;alarm;world clock;stopwatch;time zone;"
 msgstr ""
-"laiks;taimeris;modinātājs;pasaules pulkstenis;hronometrs;laika zona;signāls;"
+"laiks;taimeris;modinātājs;pasaules pulkstenis;hronometrs;laika josla;signāls;"
 
-#: data/org.gnome.clocks.desktop.in.in:17
+#: data/org.gnome.clocks.desktop.in.in:16
 msgid "Allows world clocks to be displayed for your time zone."
 msgstr "Ļauj parādīt pasaules pulksteņus jūsu laika joslai."
 
@@ -51,7 +53,7 @@ msgstr "Saraksts ar pasaules pulksteņiem, ko rādīt."
 
 #: data/org.gnome.clocks.gschema.xml.in:12
 msgid "Configured alarms"
-msgstr "Konfigurēt signālu."
+msgstr "Konfigurētie signāli"
 
 #: data/org.gnome.clocks.gschema.xml.in:13
 msgid "List of alarms set."
@@ -59,7 +61,7 @@ msgstr "Iestatīto signālu saraksts."
 
 #: data/org.gnome.clocks.gschema.xml.in:19
 msgid "Configured Timers"
-msgstr "Konfigurēt taimerus"
+msgstr "Konfigurētie taimeri"
 
 #: data/org.gnome.clocks.gschema.xml.in:20
 msgid "List of timers set."
@@ -87,7 +89,7 @@ msgstr "Loga platums un augstums"
 
 #: data/org.gnome.clocks.gschema.xml.in:52
 msgid "Width and height of the window."
-msgstr "Loga platums un augstums"
+msgstr "Loga platums un augstums."
 
 #: data/org.gnome.clocks.gschema.xml.in:58
 msgid "Panel state"
@@ -99,7 +101,7 @@ msgstr "Pašreizējais pulksteņa panelis."
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:7
 msgid "Keep track of time"
-msgstr "Seko līdzi laikam"
+msgstr "Sekojiet līdzi laikam"
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:9
 msgid ""
@@ -111,142 +113,43 @@ msgstr ""
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:14
 msgid "Show the time in different cities around the world"
-msgstr "Rādīt laiku dažādās pasaules pilsētās"
+msgstr "Rādiet laiku dažādās pasaules pilsētās"
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:15
 msgid "Set alarms to wake you up"
-msgstr "Iestatiet modinātāju, lai pamostos"
+msgstr "Iestatiet modinātāju, kas jūs pamodinās"
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:16
 msgid "Measure elapsed time with an accurate stopwatch"
-msgstr "Mērīt pagājušo laiku ar precīzu hronometru"
+msgstr "Mēriet pagājušo laiku ar precīzu hronometru"
 
 #: data/org.gnome.clocks.metainfo.xml.in.in:17
 msgid "Set timers to properly cook your food"
 msgstr "Iestatiet taimerus, lai pareizi pagatavotu ēdienu"
 
-#: data/org.gnome.clocks.metainfo.xml.in.in:39
+#: data/org.gnome.clocks.metainfo.xml.in.in:34
 msgid "Initial screen"
 msgstr "Sākotnējais ekrāns"
 
-#: data/org.gnome.clocks.metainfo.xml.in.in:43
+#: data/org.gnome.clocks.metainfo.xml.in.in:38
 msgid "Alarms screen"
 msgstr "Signālu ekrāns"
 
-#: data/org.gnome.clocks.metainfo.xml.in.in:47
+#: data/org.gnome.clocks.metainfo.xml.in.in:42
 msgid "Stopwatch screen"
 msgstr "Hronometra ekrāns"
 
-#: data/org.gnome.clocks.metainfo.xml.in.in:51
+#: data/org.gnome.clocks.metainfo.xml.in.in:46
 msgid "Timer screen"
 msgstr "Taimera ekrāns"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.clocks.metainfo.xml.in.in:169 src/window.vala:246
+#: data/org.gnome.clocks.metainfo.xml.in.in:228
+#: data/org.gnome.clocks.metainfo.xml.in.in:230 src/window.vala:254
 msgid "The GNOME Project"
 msgstr "GNOME projekts"
 
-#: data/gtk/help-overlay.ui:11
-msgctxt "shortcut window"
-msgid "General"
-msgstr "Vispārēji"
-
-#: data/gtk/help-overlay.ui:15
-msgctxt "shortcut window"
-msgid "Show Help"
-msgstr "Rādīt palīdzību"
-
-#: data/gtk/help-overlay.ui:21
-msgctxt "shortcut window"
-msgid "Open Menu"
-msgstr "Atvērt izvēlni"
-
-#: data/gtk/help-overlay.ui:27
-msgctxt "shortcut window"
-msgid "Keyboard Shortcuts"
-msgstr "Tastatūras īsinājumtaustiņi"
-
-#: data/gtk/help-overlay.ui:33
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Iziet"
-
-#: data/gtk/help-overlay.ui:39
-msgctxt "shortcut window"
-msgid "Go to the Next Section"
-msgstr "Iet uz nākamo sadaļu"
-
-#: data/gtk/help-overlay.ui:45
-msgctxt "shortcut window"
-msgid "Go to the Previous Section"
-msgstr "Iet uz iepriekšējo sadaļu"
-
-#: data/gtk/help-overlay.ui:51
-msgctxt "shortcut window"
-msgid "Go to the World Section"
-msgstr "Iet uz pasaules sadaļu"
-
-#: data/gtk/help-overlay.ui:57
-msgctxt "shortcut window"
-msgid "Go to the Alarms Section"
-msgstr "Iet uz signālu sadaļu"
-
-#: data/gtk/help-overlay.ui:63
-msgctxt "shortcut window"
-msgid "Go to the Stopwatch Section"
-msgstr "Iet uz hronometra sadaļu"
-
-#: data/gtk/help-overlay.ui:69
-msgctxt "shortcut window"
-msgid "Go to the Timer Section"
-msgstr "Iet uz taimera sadaļu"
-
-#: data/gtk/help-overlay.ui:77
-msgctxt "shortcut window"
-msgid "World Clocks"
-msgstr "Pasaules pulksteņi"
-
-#: data/gtk/help-overlay.ui:81
-msgctxt "shortcut window"
-msgid "Add a World Clock"
-msgstr "Pievienot pasaules pulksteni"
-
-#: data/gtk/help-overlay.ui:89
-msgctxt "shortcut window"
-msgid "Alarm"
-msgstr "Signāls"
-
-#: data/gtk/help-overlay.ui:93
-msgctxt "shortcut window"
-msgid "Add an Alarm"
-msgstr "Pievienot signālu"
-
-#: data/gtk/help-overlay.ui:101
-msgctxt "shortcut window"
-msgid "Stopwatch"
-msgstr "Hronometrs"
-
-#: data/gtk/help-overlay.ui:105
-msgctxt "shortcut window"
-msgid "Pause All"
-msgstr "Pauzēt visus"
-
-#: data/gtk/help-overlay.ui:113
-msgctxt "shortcut window"
-msgid "Timer"
-msgstr "Taimeris"
-
-#: data/gtk/help-overlay.ui:117
-msgctxt "shortcut window"
-msgid "Reset"
-msgstr "Atstatīt"
-
-#: data/gtk/help-overlay.ui:123
-msgctxt "shortcut window"
-msgid "New Timer"
-msgstr "Jauns taimeris"
-
-#: data/ui/alarm-day-picker-row.ui:17
+#: data/ui/alarm-day-picker-row.ui:21
 msgid "Repeat"
 msgstr "Atkārtot"
 
@@ -254,59 +157,75 @@ msgstr "Atkārtot"
 msgid "Add A_larm…"
 msgstr "Pievienot signā_lu…"
 
-#: data/ui/alarm-ringing-panel.ui:26 src/alarm-item.vala:195
-msgid "Stop"
-msgstr "Apturēt"
+#: data/ui/alarm-ringing-panel.ui:26
+msgid "_Stop"
+msgstr "_Apturēt"
 
-#: data/ui/alarm-ringing-panel.ui:41 src/alarm-item.vala:196
-msgid "Snooze"
-msgstr "Iesnaudināt"
+#: data/ui/alarm-ringing-panel.ui:42
+msgid "S_nooze"
+msgstr "Atli_kt"
 
 #: data/ui/alarm-row.ui:47
 msgid "Repeats"
 msgstr "Atkārtojas"
 
-#: data/ui/alarm-row.ui:71 data/ui/timer-row.ui:152 data/ui/world-row.ui:19
+#: data/ui/alarm-row.ui:67
+msgid "Enable Alarm"
+msgstr "Iespējot signālu"
+
+#: data/ui/alarm-row.ui:72 data/ui/timer-row.ui:152 data/ui/world-row.ui:19
 msgid "Delete"
 msgstr "Dzēst"
 
 #. Translators: Tooltip for the + button
 #: data/ui/alarm-setup-dialog.ui:6 src/alarm-face.vala:28
-#: src/alarm-setup-dialog.vala:110
+#: src/alarm-setup-dialog.vala:126
 msgid "New Alarm"
 msgstr "Jauns signāls"
 
-#: data/ui/alarm-setup-dialog.ui:15 data/ui/world-location-dialog.ui:15
+#: data/ui/alarm-setup-dialog.ui:22 data/ui/world-location-dialog.ui:16
 msgid "_Cancel"
 msgstr "At_celt"
 
-#: data/ui/alarm-setup-dialog.ui:22 data/ui/world-location-dialog.ui:23
+#: data/ui/alarm-setup-dialog.ui:29 data/ui/world-location-dialog.ui:24
 msgid "_Add"
 msgstr "_Pievienot"
 
-#: data/ui/alarm-setup-dialog.ui:113
+#: data/ui/alarm-setup-dialog.ui:44
+msgid "You already have an alarm for this time"
+msgstr "Šim laikam jau ir iestatīts signāls"
+
+#: data/ui/alarm-setup-dialog.ui:65 data/ui/timer-setup.ui:205
+msgid "Hours"
+msgstr "Stundas"
+
+#: data/ui/alarm-setup-dialog.ui:90 data/ui/timer-setup.ui:238
+msgid "Minutes"
+msgstr "Minūtes"
+
+#: data/ui/alarm-setup-dialog.ui:124
 msgid "Name"
 msgstr "Nosaukums"
 
-#: data/ui/alarm-setup-dialog.ui:120
+#: data/ui/alarm-setup-dialog.ui:135 data/ui/alarm-setup-dialog.ui:195
+msgid "Alarm Sound"
+msgstr "Signāla skaņa"
+
+#: data/ui/alarm-setup-dialog.ui:160
 msgid "Ring Duration"
 msgstr "Zvana ilgums"
 
-#: data/ui/alarm-setup-dialog.ui:126
+#: data/ui/alarm-setup-dialog.ui:166
 msgid "Snooze Duration"
-msgstr "Snaudas ilgums"
+msgstr "Atlikšanas ilgums"
 
-#: data/ui/alarm-setup-dialog.ui:138
-msgid "You already have an alarm for this time."
-msgstr "Šim laikam jau ir iestatīts modinātājs."
-
-#: data/ui/alarm-setup-dialog.ui:145
+#: data/ui/alarm-setup-dialog.ui:175
 msgid "R_emove Alarm"
-msgstr "Izņ_emt signālu"
+msgstr "Noņ_emt signālu"
 
 #: data/ui/header-bar.ui:6
 msgid "_Keyboard Shortcuts"
-msgstr "_Tastatūras īsinājumtaustiņi"
+msgstr "_Tastatūras saīsnes"
 
 #: data/ui/header-bar.ui:10
 msgid "_Help"
@@ -314,19 +233,125 @@ msgstr "_Palīdzība"
 
 #: data/ui/header-bar.ui:14
 msgid "_About Clocks"
-msgstr "Par pulksteņiem"
+msgstr "P_ar Pulksteņiem"
 
 #: data/ui/header-bar.ui:56
 msgid "Main Menu"
 msgstr "Galvenā izvēlne"
 
-#: data/ui/stopwatch-face.ui:100
-msgid "_Start"
+#: data/ui/shortcuts-dialog.ui:6
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: data/ui/shortcuts-dialog.ui:10
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Rādīt palīdzību"
+
+#: data/ui/shortcuts-dialog.ui:16
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Atvērt izvēlni"
+
+#: data/ui/shortcuts-dialog.ui:22
+msgctxt "shortcut window"
+msgid "Keyboard Shortcuts"
+msgstr "Tastatūras saīsnes"
+
+#: data/ui/shortcuts-dialog.ui:28
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Iziet"
+
+#: data/ui/shortcuts-dialog.ui:34
+msgctxt "shortcut window"
+msgid "Go to the Next Section"
+msgstr "Iet uz nākamo sadaļu"
+
+#: data/ui/shortcuts-dialog.ui:40
+msgctxt "shortcut window"
+msgid "Go to the Previous Section"
+msgstr "Iet uz iepriekšējo sadaļu"
+
+#: data/ui/shortcuts-dialog.ui:46
+msgctxt "shortcut window"
+msgid "Go to the World Section"
+msgstr "Iet uz pasaules sadaļu"
+
+#: data/ui/shortcuts-dialog.ui:52
+msgctxt "shortcut window"
+msgid "Go to the Alarms Section"
+msgstr "Iet uz signālu sadaļu"
+
+#: data/ui/shortcuts-dialog.ui:58
+msgctxt "shortcut window"
+msgid "Go to the Stopwatch Section"
+msgstr "Iet uz hronometra sadaļu"
+
+#: data/ui/shortcuts-dialog.ui:64
+msgctxt "shortcut window"
+msgid "Go to the Timer Section"
+msgstr "Iet uz taimera sadaļu"
+
+#: data/ui/shortcuts-dialog.ui:71
+msgctxt "shortcut window"
+msgid "World Clocks"
+msgstr "Pasaules pulksteņi"
+
+#: data/ui/shortcuts-dialog.ui:75
+msgctxt "shortcut window"
+msgid "Add a World Clock"
+msgstr "Pievienot pasaules pulksteni"
+
+#: data/ui/shortcuts-dialog.ui:82
+msgctxt "shortcut window"
+msgid "Alarm"
+msgstr "Signāls"
+
+#: data/ui/shortcuts-dialog.ui:86
+msgctxt "shortcut window"
+msgid "Add an Alarm"
+msgstr "Pievienot signālu"
+
+#: data/ui/shortcuts-dialog.ui:93
+msgctxt "shortcut window"
+msgid "Stopwatch"
+msgstr "Hronometrs"
+
+#: data/ui/shortcuts-dialog.ui:97
+msgctxt "shortcut window"
+msgid "Pause All"
+msgstr "Pauzēt visus"
+
+#: data/ui/shortcuts-dialog.ui:104
+msgctxt "shortcut window"
+msgid "Timer"
+msgstr "Taimeris"
+
+#: data/ui/shortcuts-dialog.ui:108
+msgctxt "shortcut window"
+msgid "Reset"
+msgstr "Atiestatīt"
+
+#: data/ui/shortcuts-dialog.ui:114
+msgctxt "shortcut window"
+msgid "New Timer"
+msgstr "Jauns taimeris"
+
+#. Translators: An alarm or timer empty sound name
+#: data/ui/sound-chooser.ui:19
+msgid "Silent"
+msgstr "Bez skaņas"
+
+#: data/ui/stopwatch-face.ui:131 data/ui/timer-face.ui:26
+#: src/stopwatch-face.vala:197
+msgid "St_art"
 msgstr "_Sākt"
 
-#: data/ui/stopwatch-face.ui:115 src/stopwatch-face.vala:185
-msgid "Clear"
-msgstr "Attīrīt"
+#: data/ui/stopwatch-face.ui:145 src/stopwatch-face.vala:180
+msgid "_Clear"
+msgstr "_Notīrīt"
 
 #: data/ui/stopwatch-laps-row.ui:14
 msgid "Time"
@@ -336,79 +361,125 @@ msgstr "Laiks"
 msgid "Difference"
 msgstr "Atšķirība"
 
-#: data/ui/timer-face.ui:27
-msgid "St_art"
-msgstr "_Sākt"
-
 #: data/ui/timer-row.ui:32
 msgid "Title…"
 msgstr "Nosaukums…"
 
-#: data/ui/timer-row.ui:74 src/stopwatch-face.vala:165
+#: data/ui/timer-row.ui:74
 msgid "Pause"
 msgstr "Pauzēt"
 
-#: data/ui/timer-row.ui:92 data/ui/timer-setup-dialog.ui:21
-#: src/stopwatch-face.vala:202
+#: data/ui/timer-row.ui:92 data/ui/timer-setup-dialog.ui:26
 msgid "Start"
 msgstr "Sākt"
 
 #: data/ui/timer-row.ui:119
 msgid "Reset"
-msgstr "Atstatīt"
+msgstr "Atiestatīt"
 
 #. Translators: Tooltip for the + button
 #: data/ui/timer-setup-dialog.ui:4 src/timer-face.vala:39
 msgid "New Timer"
 msgstr "Jauns taimeris"
 
-#: data/ui/timer-setup.ui:31
+#: data/ui/timer-setup.ui:35
 msgid "Quick Start"
 msgstr "Ātrais starts"
 
-#: data/ui/timer-setup.ui:47
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:55
+msgid "One minute"
+msgstr "Viena minūte"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:60
 msgid "1 m"
 msgstr "1 min"
 
-#: data/ui/timer-setup.ui:58
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:70
+msgid "Two minutes"
+msgstr "Divas minūtes"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:75
 msgid "2 m"
 msgstr "2 min"
 
-#: data/ui/timer-setup.ui:69
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:85
+msgid "Three minutes"
+msgstr "Trīs minūtes"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:90
 msgid "3 m"
 msgstr "3 min"
 
-#: data/ui/timer-setup.ui:80
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:100
+msgid "Five minutes"
+msgstr "Piecas minūtes"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:105
 msgid "5 m"
 msgstr "5 min"
 
-#: data/ui/timer-setup.ui:91
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:115
+msgid "Thirty minutes"
+msgstr "Trīsdesmit minūtes"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:120
 msgid "30 m"
 msgstr "30 min"
 
-#: data/ui/timer-setup.ui:102
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:130
+msgid "Fifteen minutes"
+msgstr "Piecpadsmit minūtes"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:135
 msgid "15 m"
 msgstr "15 min"
 
-#: data/ui/timer-setup.ui:113
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:145
+msgid "Fortyfive minutes"
+msgstr "Četrdesmit piecas minūtes"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:150
 msgid "45 m"
 msgstr "45 min"
 
-#: data/ui/timer-setup.ui:124
+#. Translators: An accessible timer quick start value
+#: data/ui/timer-setup.ui:160
+msgid "One hour"
+msgstr "Viena stunda"
+
+#. Translators: A timer quick start value
+#: data/ui/timer-setup.ui:165
 msgid "1 h"
 msgstr "1 h"
 
-#: data/ui/timer-setup.ui:137
+#: data/ui/timer-setup.ui:174
 msgid "Set Timer"
 msgstr "Iestatīt taimeri"
 
-#: data/ui/timer-setup.ui:163 data/ui/timer-setup.ui:195
-#: data/ui/timer-setup.ui:228
+#: data/ui/timer-setup.ui:200 data/ui/timer-setup.ui:233
+#: data/ui/timer-setup.ui:267
 msgid "0"
 msgstr "0"
 
-#: data/ui/timer-setup.ui:264
-#| msgid "Title…"
+#: data/ui/timer-setup.ui:272
+msgid "Seconds"
+msgstr "Sekundes"
+
+#: data/ui/timer-setup.ui:304
 msgid "Title"
 msgstr "Nosaukums"
 
@@ -436,17 +507,33 @@ msgstr "Pulkstenis"
 msgid "Alarm Ringing"
 msgstr "Signāls skan"
 
-#: data/ui/world-face.ui:15
+#: data/ui/world-face.ui:14
 msgid "_Add World Clock…"
 msgstr "Pievienot p_asaules pulksteni…"
 
 #: data/ui/world-location-dialog.ui:4
-msgid "Add a New World Clock"
-msgstr "Pievienot jaunu pasaules pulksteni"
+msgid "Add World Clock"
+msgstr "Pievienot pasaules pulksteni"
 
-#: data/ui/world-location-dialog.ui:52
-msgid "Search for a City"
-msgstr "Meklēt pilsētu"
+#: data/ui/world-location-dialog.ui:43
+msgid "Search cities"
+msgstr "Meklēt pilsētas"
+
+#: data/ui/world-location-dialog.ui:54
+msgid "Perform a Search"
+msgstr "Veiciet meklēšanu"
+
+#: data/ui/world-location-dialog.ui:55
+msgid "The search results will appear here"
+msgstr "Meklēšanas rezultāti parādīsies šeit"
+
+#: data/ui/world-location-dialog.ui:61
+msgid "No Results Found"
+msgstr "Nav atrastu rezultātu"
+
+#: data/ui/world-location-dialog.ui:62
+msgid "Try a different search"
+msgstr "Mēģiniet meklēt citādi"
 
 #: data/ui/world-standalone.ui:97
 msgid "Sunrise"
@@ -461,24 +548,32 @@ msgstr "Saulriets"
 msgid "Alarm set for %s from now"
 msgstr "Iestatīts signāls %s no šī brīža"
 
-#. Prior to 3.36 unamed alarms would just be called "Alarm",
+#. Prior to 3.36 unnamed alarms would just be called "Alarm",
 #. pretend alarms called "Alarm" don't have a name (of course
 #. this fails if the language/translation has since changed)
-#: src/alarm-item.vala:192 src/alarm-row.vala:90 src/window.vala:295
+#: src/alarm-item.vala:199 src/alarm-row.vala:90 src/window.vala:300
 msgid "Alarm"
 msgstr "Signāls"
+
+#: src/alarm-item.vala:202
+msgid "Stop"
+msgstr "Apturēt"
+
+#: src/alarm-item.vala:203
+msgid "Snooze"
+msgstr "Atlikt"
 
 #. Translators: The alarm for the time %s titled %s has been "snoozed"
 #: src/alarm-row.vala:97
 #, c-format
 msgid "%s: Snoozed until %s"
-msgstr "%s: snauž līdz %s"
+msgstr "%s: atlikts līdz %s"
 
 #. Translators: %s is a time
 #: src/alarm-row.vala:100
 #, c-format
 msgid "Snoozed until %s"
-msgstr "Snauž līdz %s"
+msgstr "Atlikts līdz %s"
 
 #. Translators: The alarm titled %s was "missed"
 #: src/alarm-row.vala:107
@@ -490,60 +585,179 @@ msgstr "Signāls %s tika palaists garām"
 msgid "Alarm was missed"
 msgstr "Signāls tika palaists garām"
 
-#: src/alarm-setup-dialog.vala:41
+#: src/alarm-setup-dialog.vala:39
 msgid "1 minute"
 msgstr "1 minūte"
 
-#: src/alarm-setup-dialog.vala:42
+#: src/alarm-setup-dialog.vala:40
 msgid "5 minutes"
 msgstr "5 minūtes"
 
-#: src/alarm-setup-dialog.vala:43
+#: src/alarm-setup-dialog.vala:41
 msgid "10 minutes"
 msgstr "10 minūtes"
 
-#: src/alarm-setup-dialog.vala:44
+#: src/alarm-setup-dialog.vala:42
 msgid "15 minutes"
 msgstr "15 minūtes"
 
-#: src/alarm-setup-dialog.vala:45
+#: src/alarm-setup-dialog.vala:43
 msgid "20 minutes"
 msgstr "20 minūtes"
 
-#: src/alarm-setup-dialog.vala:46
+#: src/alarm-setup-dialog.vala:44
 msgid "30 minutes"
 msgstr "30 minūtes"
 
-#: src/alarm-setup-dialog.vala:110
+#: src/alarm-setup-dialog.vala:126
 msgid "Edit Alarm"
 msgstr "Rediģēt signālu"
 
-#: src/alarm-setup-dialog.vala:113
+#: src/alarm-setup-dialog.vala:129
 msgid "_Done"
-msgstr "_Pabeigts"
+msgstr "_Gatavs"
+
+#. FIXME GtkMediaFile doesn't support gapless looping, causing audible
+#. clicks in alarm sounds. This is caused by GstPlay not supporting
+#. gapless chainup or looping.
+#. See https://gitlab.freedesktop.org/gstreamer/gstreamer/-/issues/1200
+#. for more information.
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:37
+msgid "Beep-Beep"
+msgstr "Pīp-pīp"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:39
+msgid "Bird"
+msgstr "Putns"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:41
+msgid "Bonfire"
+msgstr "Ugunskurs"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:43
+msgid "Boudoir"
+msgstr "Buduārs"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:45
+msgid "Bouncing"
+msgstr "Lēkāšana"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:47
+msgid "Cautious Steps"
+msgstr "Piesardzīgi soļi"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:49
+msgid "Chirping"
+msgstr "Čivināšana"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:51
+msgid "Class Act"
+msgstr "Elegance"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:53
+msgid "Crossing Bell"
+msgstr "Pārbrauktuves zvans"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:55
+msgid "Daydreaming"
+msgstr "Sapņošana"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:57
+msgid "Digitone"
+msgstr "Digitons"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:59
+msgid "Enchanting"
+msgstr "Burvība"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:61
+msgid "Glass Bell"
+msgstr "Stikla zvans"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:63
+msgid "Guitar"
+msgstr "Ģitāra"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:65
+msgid "Jolly"
+msgstr "Jautrība"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:67
+msgid "Mystery"
+msgstr "Noslēpums"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:69
+msgid "Ping Ping"
+msgstr "Ping ping"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:71
+msgid "School Bell"
+msgstr "Skolas zvans"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:73
+msgid "Sonar"
+msgstr "Sonārs"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:75
+msgid "Sparkling"
+msgstr "Dzirkstis"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:77
+msgid "Tingling"
+msgstr "Džinkstēšana"
+
+#. Translators: An alarm sound name
+#: src/alarm-sound-model.vala:79
+msgid "Toys"
+msgstr "Rotaļlietas"
 
 #: src/application.vala:23
 msgid "Print version information and exit"
 msgstr "Parādīt informāciju par versiju un iziet"
 
-#: src/stopwatch-face.vala:169 src/stopwatch-face.vala:206
-msgid "Lap"
-msgstr "Aplis"
+#: src/stopwatch-face.vala:160
+msgid "_Pause"
+msgstr "_Pauzēt"
 
-#: src/stopwatch-face.vala:181
-msgid "Resume"
-msgstr "Turpināt"
+#: src/stopwatch-face.vala:164 src/stopwatch-face.vala:201
+msgid "_Lap"
+msgstr "_Aplis"
+
+#: src/stopwatch-face.vala:176
+msgid "R_esume"
+msgstr "_Atsākt"
 
 #: src/stopwatch-laps-row.vala:48
 #, c-format
 msgid "Lap %i"
 msgstr "%i. aplis"
 
-#: src/timer-face.vala:82
+#: src/timer-face.vala:77
 msgid "Time is up!"
 msgstr "Laiks beidzies!"
 
-#: src/timer-face.vala:83
+#: src/timer-face.vala:78
 msgid "Timer countdown finished"
 msgstr "Taimera laiks iztecējis"
 
@@ -558,9 +772,9 @@ msgstr "Pašreizējā laika josla"
 #, c-format
 msgid "%s hour behind"
 msgid_plural "%s hours behind"
-msgstr[0] "%s stundu atpakaļ"
-msgstr[1] "%s stundas atpakaļ"
-msgstr[2] "%s stundu atpakaļ"
+msgstr[0] "Par %s stundām agrāk"
+msgstr[1] "Par %s stundu agrāk"
+msgstr[2] "Par %s stundām agrāk"
 
 #. Translators: The (possibly fractical) number hours in the
 #. future (relative to local) the clock/location is
@@ -568,125 +782,98 @@ msgstr[2] "%s stundu atpakaļ"
 #, c-format
 msgid "%s hour ahead"
 msgid_plural "%s hours ahead"
-msgstr[0] "%s stundu priekšā"
-msgstr[1] "%s stundas priekšā"
-msgstr[2] "%s stundu priekšā"
-
-#: src/utils.vala:103
-#, c-format
-msgid "%s day"
-msgid_plural "%s days"
-msgstr[0] "%s diena"
-msgstr[1] "%s dienas"
-msgstr[2] "%s dienu"
-
-#: src/utils.vala:105 src/utils.vala:112
-msgid " and "
-msgstr " un "
-
-#: src/utils.vala:110
-#, c-format
-msgid "%s hour"
-msgid_plural "%s hours"
-msgstr[0] "%s stunda"
-msgstr[1] "%s stundas"
-msgstr[2] "%s stundu"
-
-#: src/utils.vala:117
-#, c-format
-msgid "%s minute"
-msgid_plural "%s minutes"
-msgstr[0] "%s minūte"
-msgstr[1] "%s minūtes"
-msgstr[2] "%s minūšu"
+msgstr[0] "Par %s stundām vēlāk"
+msgstr[1] "Par %s stundu vēlāk"
+msgstr[2] "Par %s stundām vēlāk"
 
 #. Translators: This is used in the repeat toggle for Monday
-#: src/utils.vala:277
+#: src/utils.vala:249
 msgctxt "Alarm|Repeat-On|Monday"
 msgid "M"
-msgstr "P"
+msgstr "Pr"
 
 #. Translators: This is used in the repeat toggle for Tuesday
-#: src/utils.vala:279
+#: src/utils.vala:251
 msgctxt "Alarm|Repeat-On|Tuesday"
 msgid "T"
-msgstr "O"
+msgstr "Ot"
 
 #. Translators: This is used in the repeat toggle for Wednesday
-#: src/utils.vala:281
+#: src/utils.vala:253
 msgctxt "Alarm|Repeat-On|Wednesday"
 msgid "W"
-msgstr "T"
+msgstr "Tr"
 
 #. Translators: This is used in the repeat toggle for Thursday
-#: src/utils.vala:283
+#: src/utils.vala:255
 msgctxt "Alarm|Repeat-On|Thursday"
 msgid "T"
-msgstr "C"
+msgstr "Ce"
 
 #. Translators: This is used in the repeat toggle for Friday
-#: src/utils.vala:285
+#: src/utils.vala:257
 msgctxt "Alarm|Repeat-On|Friday"
 msgid "F"
 msgstr "Pk"
 
 #. Translators: This is used in the repeat toggle for Saturday
-#: src/utils.vala:287
+#: src/utils.vala:259
 msgctxt "Alarm|Repeat-On|Saturday"
 msgid "S"
-msgstr "S"
+msgstr "Se"
 
 #. Translators: This is used in the repeat toggle for Sunday
-#: src/utils.vala:289
+#: src/utils.vala:261
 msgctxt "Alarm|Repeat-On|Sunday"
 msgid "S"
 msgstr "Sv"
 
-#: src/utils.vala:303
+#: src/utils.vala:275
 msgid "Mondays"
 msgstr "Pirmdienas"
 
-#: src/utils.vala:304
+#: src/utils.vala:276
 msgid "Tuesdays"
 msgstr "Otrdienas"
 
-#: src/utils.vala:305
+#: src/utils.vala:277
 msgid "Wednesdays"
 msgstr "Trešdienas"
 
-#: src/utils.vala:306
+#: src/utils.vala:278
 msgid "Thursdays"
 msgstr "Ceturtdienas"
 
-#: src/utils.vala:307
+#: src/utils.vala:279
 msgid "Fridays"
 msgstr "Piektdienas"
 
-#: src/utils.vala:308
+#: src/utils.vala:280
 msgid "Saturdays"
 msgstr "Sestdienas"
 
-#: src/utils.vala:309
+#: src/utils.vala:281
 msgid "Sundays"
 msgstr "Svētdienas"
 
-#: src/utils.vala:435
+#: src/utils.vala:407
 msgid "Every Day"
 msgstr "Katru dienu"
 
-#: src/utils.vala:437
+#: src/utils.vala:409
 msgid "Weekdays"
 msgstr "Darba dienas"
 
-#: src/utils.vala:439
+#: src/utils.vala:411
 msgid "Weekends"
 msgstr "Nedēļas nogales"
 
-#: src/window.vala:252
+#: src/window.vala:260
 msgid "translator-credits"
 msgstr ""
 "Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Vika Leimane <vika.leimane@gmail.com>"
+"Vika Leimane <vika.leimane@gmail.com>\n"
+"Rihards Priedītis <rprieditis@gmail.com>"
 
 #. Translators: Tooltip for the + button
 #: src/world-face.vala:29
@@ -709,112 +896,3 @@ msgstr "Vakar"
 #: src/world-row.vala:47
 msgid "Current location"
 msgstr "Pašreizējā atrašanās vieta"
-
-#~ msgid "Back"
-#~ msgstr "Atpakaļ"
-
-#~ msgid "Menu"
-#~ msgstr "Izvēlne"
-
-#~ msgid "Select Duration"
-#~ msgstr "Izvēlieties ilgumu"
-
-#, c-format
-#~ msgid "Snoozed from %s: %s"
-#~ msgstr "Snauž no %s: %s"
-
-#~ msgid "Cancel"
-#~ msgstr "Atcelt"
-
-#~ msgid "Add"
-#~ msgstr "Pievienot"
-
-#~ msgid "Goals:"
-#~ msgstr "Mērķi:"
-
-#~ msgid "Active"
-#~ msgstr "Aktīvs"
-
-#~ msgid "Alarms"
-#~ msgstr "Signāli"
-
-#~ msgid "GNOME Clocks"
-#~ msgstr "GNOME pulksteņi"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Keyboard shortcuts"
-#~ msgstr "Tastatūras īsinājumtaustiņi"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Add a world clock"
-#~ msgstr "Pievienot pasaules pulksteni"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Stop / Reset"
-#~ msgstr "Sākt / atstatīt"
-
-#~ msgid "Optional"
-#~ msgstr "Neobligāts"
-
-#, c-format
-#~ msgid "Failed to show help: %s"
-#~ msgstr "Neizdevās parādīt palīdzību — %s"
-
-#~ msgid "Utilities to help you with the time."
-#~ msgstr "Utilītas, kas palīdz pārvaldīt laiku."
-
-#~ msgid "Edit"
-#~ msgstr "Rediģēt"
-
-#~ msgid "Select <b>New</b> to add a world clock"
-#~ msgstr "Izvēlieties <b>Jauns</b>, lai pievienotu pasaules pulksteni"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Select all world clocks"
-#~ msgstr "Izvēlēties visus pasaules pulksteņus"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Select all alarms"
-#~ msgstr "Izvēlēties visus signālus"
-
-#~ msgid "Select All"
-#~ msgstr "Izvēlēties visu"
-
-#~ msgid "@icon@"
-#~ msgstr "@icon@"
-
-#~ msgid "Configured timer duration in seconds."
-#~ msgstr "Konfigurēts taimera ilgumu sekundēs."
-
-#~ msgid "Select <b>New</b> to add an alarm"
-#~ msgstr "Izvēlieties <b>Jauns</b>, lai pievienotu signālu"
-
-#~ msgctxt "Alarm"
-#~ msgid "New"
-#~ msgstr "Jauns"
-
-#~ msgid "Continue"
-#~ msgstr "Turpināt"
-
-#~ msgid "Click on items to select them"
-#~ msgstr "Spiediet uz vienumiem, lai tos izvēlētos"
-
-#~ msgid "%u selected"
-#~ msgid_plural "%u selected"
-#~ msgstr[0] "%u izvēlēts"
-#~ msgstr[1] "%u izvēlēti"
-#~ msgstr[2] "%u izvēlētu"
-
-#~ msgctxt "World clock"
-#~ msgid "New"
-#~ msgstr "Jauns"
-
-#~ msgid "_About"
-#~ msgstr "P_ar"
-
-#~ msgid "_Quit"
-#~ msgstr "_Iziet"
-
-#~ msgid "org.gnome.clocks"
-#~ msgstr "org.gnome.clocks"
-
